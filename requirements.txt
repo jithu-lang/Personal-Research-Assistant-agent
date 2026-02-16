@@ -1,0 +1,22 @@
+# Core LLM + Agent Framework
+langchain==0.2.16
+langchain-core==0.2.43
+langchain-community==0.2.12
+langchain-groq==0.1.9
+
+# Vector Database
+faiss-cpu==1.7.4
+
+# Embeddings
+sentence-transformers==2.7.0
+torch>=2.0.0
+
+# Paper Fetching
+arxiv==2.1.0
+feedparser==6.0.10
+
+# Utilities
+python-dotenv==1.0.1
+requests>=2.31.0
+pydantic>=2.7.0,<3.0.0
+numpy>=1.26.0
